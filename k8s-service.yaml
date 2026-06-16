@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: im-test-app1-service
+  labels:
+    app: im-test-app1
+spec:
+  type: LoadBalancer
+  selector:
+    app: im-test-app1
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 7001
